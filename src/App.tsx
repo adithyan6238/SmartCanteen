@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import {
-  Plus, Trash2, Loader2, Database, RefreshCw,
+  Plus, Trash2, Loader2, RefreshCw,
   Utensils, Package, Users, ShoppingBag,
   CheckCircle, XCircle
 } from 'lucide-react';
